@@ -1,0 +1,2 @@
+# Prescoria
+Fishing idle/clicker
