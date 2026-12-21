@@ -1,0 +1,7 @@
+{
+  "appId": "pl.pescoria.game",
+  "appName": "Pescoria",
+  "webDir": "www",
+  "backgroundColor": "#0b1d2a",
+  "android": { "allowMixedContent": false }
+}
